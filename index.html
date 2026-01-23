@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="bootstrap.css" />
+    <script src="java.js"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <title>E-Commerce website</title>
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <div class="row">
+          <div class="div1 col-md-5">
+            <h1>Bayside Fine jewelery</h1>
+          </div>
+          <div class="div2 col-md-7 mt-2">
+            <ul>
+              <li><a href="">Home</a></li>
+              <li><a href="">Shop</a></li>
+              <li><a href="">Services</a></li>
+              <li><a href="">Contact</a></li>
+              <li><a href="">About</a></li>
+              <i class="fa-solid fa-bag-shopping"></i>
+            </ul>   
+          </div>
+        </div>
+      </div>
+    </header>
+    <div class="hero">
+      <img
+        src="./Material/Main.png"
+        onmouseover="heroHover(this)"
+        onmouseout="heroOut(this)"
+        alt=""
+      />
+    </div>
+    <div class="ringSection container mt-5">
+      <h2 class="mb-5">Shop by jewelery</h2>
+      <div class="row">
+        <div class="col-md-3 rings">
+          <img src="./Material/item-1.png" alt="" />
+          <div class="text-center">
+            <button onclick="addToCart()" class="btn btn-dark mt-3 mb-3">
+              Add to Cart
+            </button>
+          </div>
+        </div>
+        <div class="col-md-3 rings">
+          <img src="./Material/item-2.png" alt="" />
+          <div class="text-center">
+            <button onclick="addToCart()" class="btn btn-dark mt-4 mb-5">
+              Add to Cart
+            </button>
+          </div>
+        </div>
+        <div class="col-md-3 rings">
+          <img src="./Material/item-3.png" alt="" />
+          <div class="text-center">
+            <button onclick="addToCart()" class="btn btn-dark mt-4 mb-5">
+              Add to Cart
+            </button>
+          </div>
+        </div>
+        <div class="col-md-3 rings">
+          <img src="./Material/item-4.png" alt="" />
+          <div class="text-center">
+            <button onclick="addToCart()" class="btn btn-dark mt-4 mb-5">
+              Add to Cart
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="container">
+      <div class="row handCrafted">
+        <div class="col-md-5 col-sm-12 headingHand">
+          <h1>Hand Crafted Fine pieces</h1>
+          <p>
+            We also firmly believed that our customers deserved more choices,
+            straightforward information and legendary service.
+          </p>
+          <span>Learn more</span>
+        </div>
+        <div class="col-md-7 col-sm-12 rings">
+          <img src="./Material/handCrafted.png" alt="" />
+        </div>
+      </div>
+    </div>
+    <div class="ringSection container mt-5">
+      <h2 class="mb-5">Our latest jewelery</h2>
+      <div class="row">
+        <div class="col-md-4 p-2 rings2">
+          <img src="./Material/gallery-1.png" alt="" />
+        </div>
+        <div class="col-md-4 p-1 rings2">
+          <img src="./Material/gallery-2.png" alt="" />
+        </div>
+        <div class="col-md-4 p-2 rings2">
+          <img src="./Material/gallery-3.png" alt="" />
+        </div>
+        <span> View Gallery</span>
+      </div>
+    </div>
+
+    <div class="ringSection container mt-5">
+      <h2 class="mb-5">Our latest jewelery</h2>
+      <div class="row">
+        <div class="col-md-4 rings3">
+          <h1>"</h1>
+          <p>
+            Great variety of cuts and amazing customer <br />
+            service. Helped to find the perfect ring and <br />
+            helped me to personalize it a little more.
+          </p>
+          <h3>Nick jonas</h3>
+        </div>
+        <div class="col-md-4 rings3">
+          <h1>"</h1>
+          <p>
+            Great variety of cuts and amazing customer <br />
+            service. Helped to find the perfect ring and <br />
+            helped me to personalize it a little more.
+          </p>
+          <h3>Susana smith</h3>
+        </div>
+        <div class="col-md-4 rings3">
+          <h1>"</h1>
+          <p>
+            Great variety of cuts and amazing customer <br />
+            service. Helped to find the perfect ring and <br />
+            helped me to personalize it a little more.
+          </p>
+          <h3>John Doe</h3>
+        </div>
+      </div>
+    </div>
+
+    <div class="ringSection container mt-5">
+      <h2 class="mb-5">Our Services</h2>
+      <div class="row">
+        <div class="col-md-4 rings">
+          <img src="./Material/service-1.png" alt="" />
+          <p>JEWELERY REPAIR</p>
+        </div>
+        <div class="col-md-4 rings">
+          <img src="./Material/service-3.png" alt="" />
+          <p>JEWELERY POLISHING</p>
+        </div>
+        <div class="col-md-4 rings">
+          <img src="./Material/service=2.png" alt="" />
+          <p>RING SIZING</p>
+        </div>
+        <span>Learn More</span>
+      </div>
+    </div>
+
+    <div class="footerSide mt-5">
+      <div class="container">
+        <div class="row handCrafted">
+          <div class="col-md-6 rings">
+            <img src="./Material/diamond.png" alt="" />
+          </div>
+          <div class="col-md-6 headingHand">
+            <h1>Hand Crafted Fine pieces</h1>
+            <p>
+              We also firmly believed that our customers deserved more choices,
+              straightforward information and legendary service.
+            </p>
+            <span class="mb-3">Learn more</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="row main">
+          <div class="col-md-4 footerWork">
+            <h2>Product</h2>
+            <br />
+            <p>Privacy policy</p>
+            <p>Terms of service</p>
+            <p>FAQ</p>
+          </div>
+          <div class="col-md-4 footerWork">
+            <h2>Resources</h2>
+            <br />
+            <p>Documentation</p>
+            <p>Case studio</p>
+          </div>
+          <div class="col-md-4 footerWork">
+            <h2>Company</h2>
+            <br />
+            <p>Contact us</p>
+            <p>About us</p>
+          </div>
+        </div>
+      </div>
+      <div class="last">
+        <p>©2026 Bayside Fine Jewellery. All Rights Reserved.</p>
+      </div>
+    </div>
+  </body>
+</html>
